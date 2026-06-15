@@ -1,0 +1,60 @@
+{
+  "messages": [
+    {
+      "role": "developer",
+      "content": "你是一位貼心的助理，可以使用提供的工具回答使用者的問題。請用繁體中文回答。遇到任單位換算問題，請一律使用 convertUnitTool 工具，不要自己心算。"
+    },
+    {
+      "role": "user",
+      "content": "現在幾點？"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_pSC1kmssWctJS9hPWYfdC9P2\",\"type\":\"function\",\"function\":{\"name\":\"get_current_time\",\"arguments\":\"{}\"}}],\"refusal\":null,\"annotations\":[]}"
+    },
+    {
+      "role": "tool",
+      "content": "{\"role\":\"tool\",\"tool_call_id\":\"call_pSC1kmssWctJS9hPWYfdC9P2\",\"content\":\"\\\"2026/6/15 上午11:01:32\\\"\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":\"現在是 2026年6月15日 上午11:01:32（台灣時間）。需要我幫你查其他時區的時間或設定提醒嗎？\",\"refusal\":null,\"annotations\":[]}"
+    },
+    {
+      "role": "user",
+      "content": "信義區有 YouBike 可以借嗎？"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_KRbZ3gtetxzXwyxWfyz3QZsI\",\"type\":\"function\",\"function\":{\"name\":\"get_nearby_youbike\",\"arguments\":\"{\\\"lat\\\":25.033964,\\\"lon\\\":121.564468,\\\"radius\\\":2000,\\\"available_amount\\\":1,\\\"limit\\\":10}\"}}],\"refusal\":null,\"annotations\":[]}"
+    },
+    {
+      "role": "tool",
+      "content": "{\"role\":\"tool\",\"tool_call_id\":\"call_KRbZ3gtetxzXwyxWfyz3QZsI\",\"content\":\"[{\\\"name\\\":\\\"捷運台北101/世貿站(5號出口)\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"市府路/信義路(西北側)\\\",\\\"available_rent\\\":20,\\\"available_return\\\":1,\\\"total\\\":21,\\\"distance\\\":132},{\\\"name\\\":\\\"世貿三館\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"市府路/松壽路口東南側\\\",\\\"available_rent\\\":39,\\\"available_return\\\":15,\\\"total\\\":54,\\\"distance\\\":150},{\\\"name\\\":\\\"臺北南山廣場_1\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"松智路/松廉路(東北側)\\\",\\\"available_rent\\\":38,\\\"available_return\\\":19,\\\"total\\\":68,\\\"distance\\\":153},{\\\"name\\\":\\\"信義松智路口(東南側)\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"信義路五段100-1號(前)\\\",\\\"available_rent\\\":42,\\\"available_return\\\":8,\\\"total\\\":51,\\\"distance\\\":166},{\\\"name\\\":\\\"捷運台北101/世貿站(3號出口)\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"信義路五段16號前\\\",\\\"available_rent\\\":4,\\\"available_return\\\":11,\\\"total\\\":15,\\\"distance\\\":175},{\\\"name\\\":\\\"信義廣場(台北101)\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"松智路/信義路(東北側)\\\",\\\"available_rent\\\":76,\\\"available_return\\\":14,\\\"total\\\":90,\\\"distance\\\":201},{\\\"name\\\":\\\"松智松壽路口\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"松智路/松壽路(西北側)\\\",\\\"available_rent\\\":18,\\\"available_return\\\":21,\\\"total\\\":39,\\\"distance\\\":250},{\\\"name\\\":\\\"市府松壽路口\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"市府路/松壽路(東北側)\\\",\\\"available_rent\\\":28,\\\"available_return\\\":0,\\\"total\\\":28,\\\"distance\\\":264},{\\\"name\\\":\\\"市民廣場\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"市府路/松壽路(西北側)\\\",\\\"available_rent\\\":31,\\\"available_return\\\":13,\\\"total\\\":44,\\\"distance\\\":322},{\\\"name\\\":\\\"捷運台北101/世貿站(2號出口)\\\",\\\"area\\\":\\\"信義區\\\",\\\"address\\\":\\\"捷運台北101/世貿站(2號出口)(西側)\\\",\\\"available_rent\\\":11,\\\"available_return\\\":40,\\\"total\\\":52,\\\"distance\\\":324}]\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":\"有的，信義區有多個 YouBike 站點可以借車。以下為離信義區中心（約市府/101一帶）較近且可借車的幾個站點（含可借數與距離）：\\n\\n- 捷運台北101/世貿站(5號出口) — 可借 20 輛（可還 1 輛），距離約 132 m  \\n- 世貿三館 — 可借 39 輛（可還 15 輛），距離約 150 m  \\n- 臺北南山廣場_1 — 可借 38 輛（可還 19 輛），距離約 153 m  \\n- 信義松智路口(東南側) — 可借 42 輛（可還 8 輛），距離約 166 m  \\n- 捷運台北101/世貿站(3號出口) — 可借 4 輛（可還 11 輛），距離約 175 m  \\n- 信義廣場(台北101) — 可借 76 輛（可還 14 輛），距離約 201 m\\n\\n注意：市府松壽路口目前「可還」為 0（暫時無可還空位），若你預計在該站還車請改選其他有空位的站（例如捷運台北101/世貿站(2號出口) 有較多還車空位）。\\n\\n需要我幫你查離你現在位置最近的站、畫路線，或再即時更新一次可借/可還數量嗎？\",\"refusal\":null,\"annotations\":[]}"
+    },
+    {
+      "role": "user",
+      "content": "現在幾點？⼤安區還有 YouBike 可以借嗎？"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_cUtw3sKdnbfqxF9XZa0BP727\",\"type\":\"function\",\"function\":{\"name\":\"get_current_time\",\"arguments\":\"{}\"}},{\"id\":\"call_6tXRHiAIaxRJtTvPMKehe26U\",\"type\":\"function\",\"function\":{\"name\":\"get_nearby_youbike\",\"arguments\":\"{\\\"lat\\\": 25.027, \\\"lon\\\": 121.532, \\\"radius\\\": 2000, \\\"available_amount\\\": 1, \\\"limit\\\": 10}\"}}],\"refusal\":null,\"annotations\":[]}"
+    },
+    {
+      "role": "tool",
+      "content": "{\"role\":\"tool\",\"tool_call_id\":\"call_cUtw3sKdnbfqxF9XZa0BP727\",\"content\":\"\\\"2026/6/15 上午11:02:19\\\"\"}"
+    },
+    {
+      "role": "tool",
+      "content": "{\"role\":\"tool\",\"tool_call_id\":\"call_6tXRHiAIaxRJtTvPMKehe26U\",\"content\":\"[{\\\"name\\\":\\\"和平泰順街口\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"和平東路一段/泰順街口東南側\\\",\\\"available_rent\\\":8,\\\"available_return\\\":11,\\\"total\\\":19,\\\"distance\\\":93},{\\\"name\\\":\\\"和平溫州街口\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"和平東路一段187號(前)\\\",\\\"available_rent\\\":5,\\\"available_return\\\":18,\\\"total\\\":23,\\\"distance\\\":161},{\\\"name\\\":\\\"和平新生路口西南側\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"新生南路三段2號前\\\",\\\"available_rent\\\":2,\\\"available_return\\\":22,\\\"total\\\":24,\\\"distance\\\":228},{\\\"name\\\":\\\"臺灣師範大學(圖書館)\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"和平東路一段129號前\\\",\\\"available_rent\\\":25,\\\"available_return\\\":15,\\\"total\\\":40,\\\"distance\\\":233},{\\\"name\\\":\\\"和平龍泉街口\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"和平東路一段/龍泉街口西南側\\\",\\\"available_rent\\\":15,\\\"available_return\\\":19,\\\"total\\\":34,\\\"distance\\\":241},{\\\"name\\\":\\\"新生南路二段54巷口\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"新生南路二段50號\\\",\\\"available_rent\\\":8,\\\"available_return\\\":18,\\\"total\\\":26,\\\"distance\\\":291},{\\\"name\\\":\\\"錦安區民活動中心\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"潮州街160號對側\\\",\\\"available_rent\\\":7,\\\"available_return\\\":13,\\\"total\\\":20,\\\"distance\\\":312},{\\\"name\\\":\\\"新生和平路口東北側\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"新生南路二段與和平東路二段口東北側\\\",\\\"available_rent\\\":41,\\\"available_return\\\":10,\\\"total\\\":51,\\\"distance\\\":321},{\\\"name\\\":\\\"臺灣師範大學(浦城街)\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"浦城街1號對側\\\",\\\"available_rent\\\":3,\\\"available_return\\\":17,\\\"total\\\":20,\\\"distance\\\":471},{\\\"name\\\":\\\"辛亥新生路口西北側\\\",\\\"area\\\":\\\"大安區\\\",\\\"address\\\":\\\"辛亥路一段/新生南路三段(西北側)\\\",\\\"available_rent\\\":1,\\\"available_return\\\":39,\\\"total\\\":40,\\\"distance\\\":526}]\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"role\":\"assistant\",\"content\":\"現在是 2026年6月15日 上午11:02:19（台灣時間）。\\n\\n大安區有 YouBike 可借，以下是我查到的離市中心（詢問座標附近）較近且有可借車量的站點（含可借數與距離）：\\n\\n- 和平泰順街口 — 可借 8 輛，可還 11 輛，距離約 93 m  \\n- 和平溫州街口 — 可借 5 輛，可還 18 輛，距離約 161 m  \\n- 和平新生路口西南側 — 可借 2 輛，可還 22 輛，距離約 228 m  \\n- 臺灣師範大學(圖書館) — 可借 25 輛，可還 15 輛，距離約 233 m  \\n- 和平龍泉街口 — 可借 15 輛，可還 19 輛，距離約 241 m  \\n- 辛亥新生路口西北側 — 可借 1 輛，可還 39 輛，距離約 526 m\\n\\n需要我幫你查離你現在位置最近的站、畫路線，或再即時更新一次可借/可還數量嗎？\",\"refusal\":null,\"annotations\":[]}"
+    }
+  ]
+}
